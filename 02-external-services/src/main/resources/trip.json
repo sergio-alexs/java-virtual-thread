@@ -1,0 +1,1038 @@
+[
+  {
+    "airportCode":"JFK",
+    "destinationName":"New York City, USA",
+    "accommodations":[
+      {
+        "name":"NYC Grand Hotel",
+        "type":"Hotel",
+        "price":200,
+        "rating":4.6
+      },
+      {
+        "name":"Central Park View Apartment",
+        "type":"Apartment",
+        "price":180,
+        "rating":4.4
+      }
+    ],
+    "weather":{
+      "temperature":18,
+      "conditions":"Sunny"
+    },
+    "events":[
+      {
+        "name":"Broadway Show: The Phantom of the Opera",
+        "date":"2023-11-15",
+        "description":"A classic Broadway musical at Majestic Theatre."
+      },
+      {
+        "name":"Museum of Modern Art Visit",
+        "date":"2023-11-16",
+        "description":"Explore contemporary art at MoMA."
+      }
+    ],
+    "localRecommendations":{
+      "restaurants":[
+        "Joe's Pizza",
+        "Shake Shack"
+      ],
+      "sightseeing":[
+        "Times Square",
+        "Central Park"
+      ]
+    },
+    "transportation":{
+      "flights":[
+        {
+          "airline":"Delta Airlines",
+          "price":300
+        },
+        {
+          "airline":"American Airlines",
+          "price":320
+        }
+      ],
+      "carRentals":[
+        {
+          "agency":"Hertz",
+          "price":80
+        }
+      ],
+      "publicTransportations":[
+        {
+          "type":"Subway",
+          "price":2.75
+        }
+      ]
+    }
+  },
+  {
+    "airportCode":"ATL",
+    "destinationName":"Atlanta, Georgia, USA",
+    "accommodations":[
+      {
+        "name":"Peachtree Plaza Hotel",
+        "type":"Hotel",
+        "price":180,
+        "rating":4.5
+      },
+      {
+        "name":"Midtown Atlanta Condo",
+        "type":"Apartment",
+        "price":150,
+        "rating":4.3
+      }
+    ],
+    "weather":{
+      "temperature":24,
+      "conditions":"Partly Cloudy"
+    },
+    "events":[
+      {
+        "name":"Georgia Aquarium Visit",
+        "date":"2023-11-15",
+        "description":"Explore the world's largest aquarium."
+      },
+      {
+        "name":"Centennial Olympic Park",
+        "date":"2023-11-16",
+        "description":"Enjoy a day at the park in downtown Atlanta."
+      }
+    ],
+    "localRecommendations":{
+      "restaurants":[
+        "The Varsity",
+        "Mary Mac's Tea Room"
+      ],
+      "sightseeing":[
+        "Martin Luther King Jr. National Historic Site",
+        "World of Coca-Cola"
+      ]
+    },
+    "transportation":{
+      "flights":[
+        {
+          "airline":"Delta Airlines",
+          "price":250
+        },
+        {
+          "airline":"Southwest Airlines",
+          "price":280
+        }
+      ],
+      "carRentals":[
+        {
+          "agency":"Enterprise",
+          "price":70
+        }
+      ],
+      "publicTransportations":[
+        {
+          "type":"MARTA",
+          "price":2.50
+        }
+      ]
+    }
+  },
+  {
+    "airportCode":"LAS",
+    "destinationName":"Las Vegas, Nevada, USA",
+    "accommodations":[
+      {
+        "name":"The Strip Resort & Casino",
+        "type":"Hotel",
+        "price":220,
+        "rating":4.7
+      },
+      {
+        "name":"Desert Oasis Villa",
+        "type":"Villa",
+        "price":180,
+        "rating":4.5
+      }
+    ],
+    "weather":{
+      "temperature":30,
+      "conditions":"Sunny"
+    },
+    "events":[
+      {
+        "name":"Cirque du Soleil: O Show",
+        "date":"2023-11-15",
+        "description":"Witness an aquatic masterpiece by Cirque du Soleil."
+      },
+      {
+        "name":"Red Rock Canyon Tour",
+        "date":"2023-11-16",
+        "description":"Explore the stunning landscapes of Red Rock Canyon."
+      }
+    ],
+    "localRecommendations":{
+      "restaurants":[
+        "Joël Robuchon",
+        "Bacchanal Buffet"
+      ],
+      "sightseeing":[
+        "The Las Vegas Strip",
+        "Fremont Street Experience"
+      ]
+    },
+    "transportation":{
+      "flights":[
+        {
+          "airline":"American Airlines",
+          "price":350
+        },
+        {
+          "airline":"Southwest Airlines",
+          "price":320
+        }
+      ],
+      "carRentals":[
+        {
+          "agency":"Avis",
+          "price":75
+        }
+      ],
+      "publicTransportations":[
+        {
+          "type":"RTC Transit",
+          "price":5
+        }
+      ]
+    }
+  },
+  {
+    "airportCode":"LAX",
+    "destinationName":"Los Angeles, California, USA",
+    "accommodations":[
+      {
+        "name":"Hollywood Luxury Hotel",
+        "type":"Hotel",
+        "price":250,
+        "rating":4.6
+      },
+      {
+        "name":"Santa Monica Beach House",
+        "type":"Beach House",
+        "price":220,
+        "rating":4.4
+      }
+    ],
+    "weather":{
+      "temperature":26,
+      "conditions":"Sunny"
+    },
+    "events":[
+      {
+        "name":"Hollywood Walk of Fame Tour",
+        "date":"2023-11-15",
+        "description":"Stroll down the iconic Hollywood Walk of Fame."
+      },
+      {
+        "name":"Griffith Observatory Visit",
+        "date":"2023-11-16",
+        "description":"Explore the stars at Griffith Observatory."
+      }
+    ],
+    "localRecommendations":{
+      "restaurants":[
+        "In-N-Out Burger",
+        "The Cheesecake Factory"
+      ],
+      "sightseeing":[
+        "Universal Studios Hollywood",
+        "Venice Beach"
+      ]
+    },
+    "transportation":{
+      "flights":[
+        {
+          "airline":"Delta Airlines",
+          "price":320
+        },
+        {
+          "airline":"American Airlines",
+          "price":340
+        }
+      ],
+      "carRentals":[
+        {
+          "agency":"Enterprise",
+          "price":80
+        }
+      ],
+      "publicTransportations":[
+        {
+          "type":"Metro",
+          "price":1.75
+        }
+      ]
+    }
+  },
+  {
+    "airportCode":"ORD",
+    "destinationName":"Chicago, Illinois, USA",
+    "accommodations":[
+      {
+        "name":"Windy City Hotel",
+        "type":"Hotel",
+        "price":190,
+        "rating":4.5
+      },
+      {
+        "name":"Lakeview Loft Apartment",
+        "type":"Apartment",
+        "price":160,
+        "rating":4.3
+      }
+    ],
+    "weather":{
+      "temperature":15,
+      "conditions":"Partly Cloudy"
+    },
+    "events":[
+      {
+        "name":"Art Institute of Chicago",
+        "date":"2023-11-15",
+        "description":"Explore the renowned Art Institute of Chicago."
+      },
+      {
+        "name":"Navy Pier Ferris Wheel Ride",
+        "date":"2023-11-16",
+        "description":"Enjoy breathtaking views from the Navy Pier Ferris Wheel."
+      }
+    ],
+    "localRecommendations":{
+      "restaurants":[
+        "Giordano's",
+        "Portillo's"
+      ],
+      "sightseeing":[
+        "Millennium Park",
+        "The Magnificent Mile"
+      ]
+    },
+    "transportation":{
+      "flights":[
+        {
+          "airline":"United Airlines",
+          "price":260
+        },
+        {
+          "airline":"American Airlines",
+          "price":280
+        }
+      ],
+      "carRentals":[
+        {
+          "agency":"Budget",
+          "price":70
+        }
+      ],
+      "publicTransportations":[
+        {
+          "type":"CTA",
+          "price":2.50
+        }
+      ]
+    }
+  },
+  {
+    "airportCode":"SFO",
+    "destinationName":"San Francisco, California, USA",
+    "accommodations":[
+      {
+        "name":"Golden Gate Hotel",
+        "type":"Hotel",
+        "price":220,
+        "rating":4.6
+      },
+      {
+        "name":"Bayview Condo",
+        "type":"Condo",
+        "price":180,
+        "rating":4.4
+      }
+    ],
+    "weather":{
+      "temperature":21,
+      "conditions":"Sunny"
+    },
+    "events":[
+      {
+        "name":"Golden Gate Bridge Tour",
+        "date":"2023-11-15",
+        "description":"Visit the iconic Golden Gate Bridge."
+      },
+      {
+        "name":"Alcatraz Island Visit",
+        "date":"2023-11-16",
+        "description":"Explore the historic Alcatraz Island."
+      }
+    ],
+    "localRecommendations":{
+      "restaurants":[
+        "Fisherman's Wharf",
+        "The Slanted Door"
+      ],
+      "sightseeing":[
+        "Golden Gate Park",
+        "Chinatown"
+      ]
+    },
+    "transportation":{
+      "flights":[
+        {
+          "airline":"Delta Airlines",
+          "price":330
+        },
+        {
+          "airline":"Southwest Airlines",
+          "price":310
+        }
+      ],
+      "carRentals":[
+        {
+          "agency":"Avis",
+          "price":75
+        }
+      ],
+      "publicTransportations":[
+        {
+          "type":"BART",
+          "price":2.50
+        }
+      ]
+    }
+  },
+  {
+    "airportCode":"MIA",
+    "destinationName":"Miami, Florida, USA",
+    "accommodations":[
+      {
+        "name":"Miami Beachfront Resort",
+        "type":"Hotel",
+        "price":280,
+        "rating":4.7
+      },
+      {
+        "name":"Art Deco District Villa",
+        "type":"Villa",
+        "price":220,
+        "rating":4.5
+      }
+    ],
+    "weather":{
+      "temperature":28,
+      "conditions":"Sunny"
+    },
+    "events":[
+      {
+        "name":"Art Deco Historic District Tour",
+        "date":"2023-11-15",
+        "description":"Discover the vibrant history of the Art Deco District."
+      },
+      {
+        "name":"Everglades Airboat Adventure",
+        "date":"2023-11-16",
+        "description":"Explore the unique ecosystem of the Everglades."
+      }
+    ],
+    "localRecommendations":{
+      "restaurants":[
+        "Versailles Restaurant",
+        "Joe's Stone Crab"
+      ],
+      "sightseeing":[
+        "South Beach",
+        "Wynwood Walls"
+      ]
+    },
+    "transportation":{
+      "flights":[
+        {
+          "airline":"American Airlines",
+          "price":340
+        },
+        {
+          "airline":"Delta Airlines",
+          "price":320
+        }
+      ],
+      "carRentals":[
+        {
+          "agency":"Enterprise",
+          "price":70
+        }
+      ],
+      "publicTransportations":[
+        {
+          "type":"Metrorail",
+          "price":2.25
+        }
+      ]
+    }
+  },
+  {
+    "airportCode":"SEA",
+    "destinationName":"Seattle, Washington, USA",
+    "accommodations":[
+      {
+        "name":"Downtown Seattle Hotel",
+        "type":"Hotel",
+        "price":200,
+        "rating":4.6
+      },
+      {
+        "name":"Pike Place Condo",
+        "type":"Condo",
+        "price":170,
+        "rating":4.4
+      }
+    ],
+    "weather":{
+      "temperature":18,
+      "conditions":"Partly Cloudy"
+    },
+    "events":[
+      {
+        "name":"Pike Place Market Visit",
+        "date":"2023-11-15",
+        "description":"Experience the vibrant Pike Place Market."
+      },
+      {
+        "name":"Space Needle Observation Deck",
+        "date":"2023-11-16",
+        "description":"Enjoy panoramic views from the Space Needle."
+      }
+    ],
+    "localRecommendations":{
+      "restaurants":[
+        "Dahlia Lounge",
+        "Ivar's Acres of Clams"
+      ],
+      "sightseeing":[
+        "Pike Place Market",
+        "Chihuly Garden and Glass"
+      ]
+    },
+    "transportation":{
+      "flights":[
+        {
+          "airline":"Alaska Airlines",
+          "price":250
+        },
+        {
+          "airline":"Delta Airlines",
+          "price":280
+        }
+      ],
+      "carRentals":[
+        {
+          "agency":"Avis",
+          "price":75
+        }
+      ],
+      "publicTransportations":[
+        {
+          "type":"Link Light Rail",
+          "price":2.75
+        }
+      ]
+    }
+  },
+  {
+    "airportCode":"BOS",
+    "destinationName":"Boston, Massachusetts, USA",
+    "accommodations":[
+      {
+        "name":"Historic Boston Hotel",
+        "type":"Hotel",
+        "price":220,
+        "rating":4.6
+      },
+      {
+        "name":"Back Bay Apartment",
+        "type":"Apartment",
+        "price":180,
+        "rating":4.4
+      }
+    ],
+    "weather":{
+      "temperature":12,
+      "conditions":"Partly Cloudy"
+    },
+    "events":[
+      {
+        "name":"Freedom Trail Guided Tour",
+        "date":"2023-11-15",
+        "description":"Explore Boston's rich history along the Freedom Trail."
+      },
+      {
+        "name":"Harvard University Campus Visit",
+        "date":"2023-11-16",
+        "description":"Tour the renowned Harvard University campus."
+      }
+    ],
+    "localRecommendations":{
+      "restaurants":[
+        "Union Oyster House",
+        "Neptune Oyster"
+      ],
+      "sightseeing":[
+        "Fenway Park",
+        "Museum of Fine Arts"
+      ]
+    },
+    "transportation":{
+      "flights":[
+        {
+          "airline":"JetBlue Airways",
+          "price":280
+        },
+        {
+          "airline":"Delta Airlines",
+          "price":300
+        },
+        {
+          "airline":"American Airlines",
+          "price":290
+        }
+      ],
+      "carRentals":[
+        {
+          "agency":"Enterprise",
+          "price":70
+        }
+      ],
+      "publicTransportations":[
+        {
+          "type":"MBTA Subway",
+          "price":2.50
+        }
+      ]
+    }
+  },
+  {
+    "airportCode":"DFW",
+    "destinationName":"Dallas/Fort Worth, Texas, USA",
+    "accommodations":[
+      {
+        "name":"Luxury Downtown Hotel",
+        "type":"Hotel",
+        "price":240,
+        "rating":4.7
+      },
+      {
+        "name":"Texas Ranch Retreat",
+        "type":"Ranch",
+        "price":180,
+        "rating":4.5
+      },
+      {
+        "name":"Dallas Skyline View Apartment",
+        "type":"Apartment",
+        "price":200,
+        "rating":4.6
+      }
+    ],
+    "weather":{
+      "temperature":22,
+      "conditions":"Sunny"
+    },
+    "events":[
+      {
+        "name":"Sixth Floor Museum Visit",
+        "date":"2023-11-15",
+        "description":"Learn about the life and legacy of JFK."
+      },
+      {
+        "name":"Fort Worth Stockyards Rodeo",
+        "date":"2023-11-16",
+        "description":"Experience a true Texas rodeo in the Stockyards."
+      }
+    ],
+    "localRecommendations":{
+      "restaurants":[
+        "Pecan Lodge",
+        "The Rustic"
+      ],
+      "sightseeing":[
+        "Dealey Plaza",
+        "Fort Worth Stockyards"
+      ]
+    },
+    "transportation":{
+      "flights":[
+        {
+          "airline":"American Airlines",
+          "price":320
+        },
+        {
+          "airline":"Southwest Airlines",
+          "price":310
+        }
+      ],
+      "carRentals":[
+        {
+          "agency":"Hertz",
+          "price":75
+        }
+      ],
+      "publicTransportations":[
+        {
+          "type":"DART Light Rail",
+          "price":2.50
+        }
+      ]
+    }
+  },
+  {
+    "airportCode":"DEN",
+    "destinationName":"Denver, Colorado, USA",
+    "accommodations":[
+      {
+        "name":"Rocky Mountain Lodge",
+        "type":"Hotel",
+        "price":200,
+        "rating":4.6
+      },
+      {
+        "name":"Downtown Loft Apartment",
+        "type":"Apartment",
+        "price":180,
+        "rating":4.4
+      },
+      {
+        "name":"Mountain Cabin Retreat",
+        "type":"Cabin",
+        "price":220,
+        "rating":4.7
+      }
+    ],
+    "weather":{
+      "temperature":10,
+      "conditions":"Clear"
+    },
+    "events":[
+      {
+        "name":"Red Rocks Amphitheatre Concert",
+        "date":"2023-11-15",
+        "description":"Enjoy live music at the iconic Red Rocks Amphitheatre."
+      },
+      {
+        "name":"Mount Evans Scenic Drive",
+        "date":"2023-11-16",
+        "description":"Experience breathtaking views on Mount Evans."
+      }
+    ],
+    "localRecommendations":{
+      "restaurants":[
+        "Linger",
+        "The Buckhorn Exchange"
+      ],
+      "sightseeing":[
+        "Red Rocks Park",
+        "Denver Art Museum"
+      ]
+    },
+    "transportation":{
+      "flights":[
+        {
+          "airline":"United Airlines",
+          "price":260
+        },
+        {
+          "airline":"Frontier Airlines",
+          "price":240
+        }
+      ],
+      "carRentals":[
+        {
+          "agency":"Budget",
+          "price":70
+        }
+      ],
+      "publicTransportations":[
+        {
+          "type":"RTD Bus",
+          "price":3
+        }
+      ]
+    }
+  },
+  {
+    "airportCode":"IAH",
+    "destinationName":"Houston, Texas, USA",
+    "accommodations":[
+      {
+        "name":"Downtown Houston Hotel",
+        "type":"Hotel",
+        "price":210,
+        "rating":4.5
+      },
+      {
+        "name":"Southern Charm Bed & Breakfast",
+        "type":"Bed & Breakfast",
+        "price":150,
+        "rating":4.4
+      }
+    ],
+    "weather":{
+      "temperature":26,
+      "conditions":"Partly Cloudy"
+    },
+    "events":[
+      {
+        "name":"Space Center Houston Tour",
+        "date":"2023-11-15",
+        "description":"Explore the wonders of space at Space Center Houston."
+      },
+      {
+        "name":"Museum of Fine Arts, Houston Visit",
+        "date":"2023-11-16",
+        "description":"Admire art and culture at the Museum of Fine Arts."
+      }
+    ],
+    "localRecommendations":{
+      "restaurants":[
+        "The Pit Room",
+        "The Raven Grill"
+      ],
+      "sightseeing":[
+        "Space Center Houston",
+        "Houston Museum of Natural Science"
+      ]
+    },
+    "transportation":{
+      "flights":[
+        {
+          "airline":"United Airlines",
+          "price":300
+        },
+        {
+          "airline":"Southwest Airlines",
+          "price":280
+        }
+      ],
+      "carRentals":[
+        {
+          "agency":"Enterprise",
+          "price":65
+        }
+      ],
+      "publicTransportations":[
+        {
+          "type":"METRORail",
+          "price":2.50
+        }
+      ]
+    }
+  },
+  {
+    "airportCode":"MCO",
+    "destinationName":"Orlando, Florida, USA",
+    "accommodations":[
+      {
+        "name":"Magic Kingdom Resort",
+        "type":"Resort",
+        "price":250,
+        "rating":4.8
+      },
+      {
+        "name":"Lakefront Vacation Home",
+        "type":"Vacation Home",
+        "price":180,
+        "rating":4.5
+      }
+    ],
+    "weather":{
+      "temperature":28,
+      "conditions":"Sunny"
+    },
+    "events":[
+      {
+        "name":"Walt Disney World Adventure",
+        "date":"2023-11-15",
+        "description":"Embark on a magical journey at Walt Disney World."
+      },
+      {
+        "name":"Universal Studios Experience",
+        "date":"2023-11-16",
+        "description":"Explore the excitement of Universal Studios."
+      }
+    ],
+    "localRecommendations":{
+      "restaurants":[
+        "Be Our Guest Restaurant",
+        "The Ravenous Pig"
+      ],
+      "sightseeing":[
+        "Walt Disney World",
+        "Universal Studios Florida"
+      ]
+    },
+    "transportation":{
+      "flights":[
+        {
+          "airline":"Delta Airlines",
+          "price":320
+        },
+        {
+          "airline":"Southwest Airlines",
+          "price":300
+        }
+      ],
+      "carRentals":[
+        {
+          "agency":"Hertz",
+          "price":70
+        }
+      ],
+      "publicTransportations":[
+        {
+          "type":"LYNX Bus",
+          "price":2.25
+        }
+      ]
+    }
+  },
+  {
+    "airportCode":"IAD",
+    "destinationName":"Washington, D.C., USA",
+    "accommodations":[
+      {
+        "name":"Downtown DC Luxury Hotel",
+        "type":"Hotel",
+        "price":220,
+        "rating":4.6
+      },
+      {
+        "name":"Georgetown Waterfront Condo",
+        "type":"Condo",
+        "price":180,
+        "rating":4.4
+      }
+    ],
+    "weather":{
+      "temperature":16,
+      "conditions":"Partly Cloudy"
+    },
+    "events":[
+      {
+        "name":"National Mall Monument Tour",
+        "date":"2023-11-15",
+        "description":"Visit the iconic monuments on the National Mall."
+      },
+      {
+        "name":"Smithsonian Museum Exploration",
+        "date":"2023-11-16",
+        "description":"Discover world-class exhibits at the Smithsonian museums."
+      }
+    ],
+    "localRecommendations":{
+      "restaurants":[
+        "Ben's Chili Bowl",
+        "Old Ebbitt Grill"
+      ],
+      "sightseeing":[
+        "National Mall",
+        "Lincoln Memorial"
+      ]
+    },
+    "transportation":{
+      "flights":[
+        {
+          "airline":"United Airlines",
+          "price":280
+        },
+        {
+          "airline":"American Airlines",
+          "price":300
+        }
+      ],
+      "carRentals":[
+        {
+          "agency":"Enterprise",
+          "price":70
+        }
+      ],
+      "publicTransportations":[
+        {
+          "type":"DC Metro",
+          "price":2.00
+        }
+      ]
+    }
+  },
+  {
+    "airportCode":"PHL",
+    "destinationName":"Philadelphia, Pennsylvania, USA",
+    "accommodations":[
+      {
+        "name":"Historic Downtown Hotel",
+        "type":"Hotel",
+        "price":210,
+        "rating":4.5
+      },
+      {
+        "name":"City Center Apartment",
+        "type":"Apartment",
+        "price":190,
+        "rating":4.4
+      }
+    ],
+    "weather":{
+      "temperature":14,
+      "conditions":"Partly Cloudy"
+    },
+    "events":[
+      {
+        "name":"Independence Hall Tour",
+        "date":"2023-11-15",
+        "description":"Explore the birthplace of American independence."
+      },
+      {
+        "name":"Philadelphia Museum of Art Visit",
+        "date":"2023-11-16",
+        "description":"Admire world-class art collections at the museum."
+      }
+    ],
+    "localRecommendations":{
+      "restaurants":[
+        "Reading Terminal Market",
+        "Parc"
+      ],
+      "sightseeing":[
+        "Independence Hall",
+        "Liberty Bell"
+      ]
+    },
+    "transportation":{
+      "flights":[
+        {
+          "airline":"American Airlines",
+          "price":280
+        },
+        {
+          "airline":"Southwest Airlines",
+          "price":270
+        }
+      ],
+      "carRentals":[
+        {
+          "agency":"Avis",
+          "price":65
+        }
+      ],
+      "publicTransportations":[
+        {
+          "type":"SEPTA",
+          "price":2.50
+        }
+      ]
+    }
+  }
+]

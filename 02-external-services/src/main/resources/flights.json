@@ -1,0 +1,371 @@
+[
+  {
+    "airportCode": "JFK",
+    "flights": [
+      {
+        "flightNumber": "AA123",
+        "airline": "American Airlines",
+        "price": 300,
+        "flightDurationInMinutes": 120
+      },
+      {
+        "flightNumber": "DL456",
+        "airline": "Delta Air Lines",
+        "price": 350,
+        "flightDurationInMinutes": 180
+      }
+    ]
+  },
+  {
+    "airportCode": "ATL",
+    "flights": [
+      {
+        "flightNumber": "AA123",
+        "airline": "American Airlines",
+        "price": 300,
+        "flightDurationInMinutes": 120
+      },
+      {
+        "flightNumber": "DL456",
+        "airline": "Delta Air Lines",
+        "price": 350,
+        "flightDurationInMinutes": 180
+      },
+      {
+        "flightNumber": "UA789",
+        "airline": "United Airlines",
+        "price": 320,
+        "flightDurationInMinutes": 150
+      },
+      {
+        "flightNumber": "SW567",
+        "airline": "Southwest Airlines",
+        "price": 280,
+        "flightDurationInMinutes": 140
+      }
+    ]
+  },
+  {
+    "airportCode": "LAS",
+    "flights": [
+      {
+        "flightNumber": "AA123",
+        "airline": "American Airlines",
+        "price": 320,
+        "flightDurationInMinutes": 130
+      },
+      {
+        "flightNumber": "DL456",
+        "airline": "Delta Air Lines",
+        "price": 340,
+        "flightDurationInMinutes": 150
+      },
+      {
+        "flightNumber": "UA789",
+        "airline": "United Airlines",
+        "price": 310,
+        "flightDurationInMinutes": 140
+      },
+      {
+        "flightNumber": "SW567",
+        "airline": "Southwest Airlines",
+        "price": 290,
+        "flightDurationInMinutes": 160
+      },
+      {
+        "flightNumber": "AA789",
+        "airline": "American Airlines",
+        "price": 330,
+        "flightDurationInMinutes": 135
+      }
+    ]
+  },
+  {
+    "airportCode": "LAX",
+    "flights": [
+      {
+        "flightNumber": "UA789",
+        "airline": "United Airlines",
+        "price": 340,
+        "flightDurationInMinutes": 190
+      },
+      {
+        "flightNumber": "SW567",
+        "airline": "Southwest Airlines",
+        "price": 330,
+        "flightDurationInMinutes": 160
+      },
+      {
+        "flightNumber": "B6C23",
+        "airline": "JetBlue Airways",
+        "price": 370,
+        "flightDurationInMinutes": 175
+      }
+    ]
+  },
+  {
+    "airportCode": "ORD",
+    "flights": [
+      {
+        "flightNumber": "WN345",
+        "airline": "Southwest Airlines",
+        "price": 320,
+        "flightDurationInMinutes": 160
+      },
+      {
+        "flightNumber": "B6X987",
+        "airline": "JetBlue Airways",
+        "price": 370,
+        "flightDurationInMinutes": 175
+      }
+    ]
+  },
+  {
+    "airportCode": "SFO",
+    "flights": [
+      {
+        "flightNumber": "UA789",
+        "airline": "United Airlines",
+        "price": 360,
+        "flightDurationInMinutes": 190
+      },
+      {
+        "flightNumber": "DL456",
+        "airline": "Delta Airlines",
+        "price": 350,
+        "flightDurationInMinutes": 180
+      },
+      {
+        "flightNumber": "WN345",
+        "airline": "Southwest Airlines",
+        "price": 330,
+        "flightDurationInMinutes": 170
+      },
+      {
+        "flightNumber": "B6X987",
+        "airline": "JetBlue Airways",
+        "price": 370,
+        "flightDurationInMinutes": 175
+      },
+      {
+        "flightNumber": "AA123",
+        "airline": "American Airlines",
+        "price": 350,
+        "flightDurationInMinutes": 180
+      }
+    ]
+  },
+  {
+    "airportCode": "MIA",
+    "flights": [
+      {
+        "flightNumber": "WN345",
+        "airline": "Southwest Airlines",
+        "price": 320,
+        "flightDurationInMinutes": 160
+      },
+      {
+        "flightNumber": "AA123",
+        "airline": "American Airlines",
+        "price": 350,
+        "flightDurationInMinutes": 180
+      },
+      {
+        "flightNumber": "DL456",
+        "airline": "Delta Airlines",
+        "price": 340,
+        "flightDurationInMinutes": 170
+      },
+      {
+        "flightNumber": "UA789",
+        "airline": "United Airlines",
+        "price": 360,
+        "flightDurationInMinutes": 190
+      },
+      {
+        "flightNumber": "B6X987",
+        "airline": "JetBlue Airways",
+        "price": 370,
+        "flightDurationInMinutes": 175
+      }
+    ]
+  },
+  {
+    "airportCode": "SEA",
+    "flights": [
+      {
+        "flightNumber": "DL456",
+        "airline": "Delta Airlines",
+        "price": 330,
+        "flightDurationInMinutes": 170
+      },
+      {
+        "flightNumber": "UA789",
+        "airline": "United Airlines",
+        "price": 350,
+        "flightDurationInMinutes": 180
+      },
+      {
+        "flightNumber": "WN345",
+        "airline": "Southwest Airlines",
+        "price": 340,
+        "flightDurationInMinutes": 175
+      },
+      {
+        "flightNumber": "AA123",
+        "airline": "American Airlines",
+        "price": 360,
+        "flightDurationInMinutes": 190
+      },
+      {
+        "flightNumber": "B6X987",
+        "airline": "JetBlue Airways",
+        "price": 370,
+        "flightDurationInMinutes": 175
+      }
+    ]
+  },
+  {
+    "airportCode": "BOS",
+    "flights": [
+      {
+        "flightNumber": "UA789",
+        "airline": "United Airlines",
+        "price": 350,
+        "flightDurationInMinutes": 180
+      },
+      {
+        "flightNumber": "AA123",
+        "airline": "American Airlines",
+        "price": 330,
+        "flightDurationInMinutes": 170
+      },
+      {
+        "flightNumber": "DL456",
+        "airline": "Delta Airlines",
+        "price": 360,
+        "flightDurationInMinutes": 190
+      },
+      {
+        "flightNumber": "WN345",
+        "airline": "Southwest Airlines",
+        "price": 340,
+        "flightDurationInMinutes": 175
+      },
+      {
+        "flightNumber": "B6X987",
+        "airline": "JetBlue Airways",
+        "price": 370,
+        "flightDurationInMinutes": 175
+      }
+    ]
+  },
+  {
+    "airportCode": "DFW",
+    "flights": [
+      {
+        "flightNumber": "DL456",
+        "airline": "Delta Airlines",
+        "price": 320,
+        "flightDurationInMinutes": 155
+      }
+    ]
+  },
+  {
+    "airportCode": "DEN",
+    "flights": [
+      {
+        "flightNumber": "DL456",
+        "airline": "Delta Airlines",
+        "price": 320,
+        "flightDurationInMinutes": 155
+      },
+      {
+        "flightNumber": "UA789",
+        "airline": "United Airlines",
+        "price": 310,
+        "flightDurationInMinutes": 160
+      },
+      {
+        "flightNumber": "WN345",
+        "airline": "Southwest Airlines",
+        "price": 300,
+        "flightDurationInMinutes": 150
+      }
+    ]
+  },
+  {
+    "airportCode": "IAH",
+    "flights": [
+      {
+        "flightNumber": "DL456",
+        "airline": "Delta Airlines",
+        "price": 320,
+        "flightDurationInMinutes": 155
+      },
+      {
+        "flightNumber": "AA123",
+        "airline": "American Airlines",
+        "price": 330,
+        "flightDurationInMinutes": 165
+      },
+      {
+        "flightNumber": "WN345",
+        "airline": "Southwest Airlines",
+        "price": 300,
+        "flightDurationInMinutes": 150
+      }
+    ]
+  },
+  {
+    "airportCode": "MCO",
+    "flights": [
+      {
+        "flightNumber": "DL456",
+        "airline": "Delta Airlines",
+        "price": 320,
+        "flightDurationInMinutes": 155
+      },
+      {
+        "flightNumber": "UA789",
+        "airline": "United Airlines",
+        "price": 310,
+        "flightDurationInMinutes": 160
+      }
+    ]
+  },
+  {
+    "airportCode": "IAD",
+    "flights": [
+      {
+        "flightNumber": "AA456",
+        "airline": "American Airlines",
+        "price": 330,
+        "flightDurationInMinutes": 160
+      },
+      {
+        "flightNumber": "UA789",
+        "airline": "United Airlines",
+        "price": 310,
+        "flightDurationInMinutes": 165
+      }
+    ]
+  },
+  {
+    "airportCode": "PHL",
+    "flights": [
+      {
+        "flightNumber": "DL456",
+        "airline": "Delta Airlines",
+        "price": 430,
+        "flightDurationInMinutes": 150
+      },
+      {
+        "flightNumber": "AA789",
+        "airline": "American Airlines",
+        "price": 360,
+        "flightDurationInMinutes": 155
+      }
+    ]
+  }
+]
